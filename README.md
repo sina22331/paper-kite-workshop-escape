@@ -1,8 +1,8 @@
 # PAPER KITE WORKSHOP — 42 Hotspots, 18 Clues, 9 Tools, 3 Locks, 1 Sunlit Room
 
 [![make.fun · best-escape-room-game-20261221-1600](https://make.fun/badge/best-escape-room-game-20261221-1600.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
-[![make.fun rank](https://make.fun/badge/best-escape-room-game-20261221-1600/rank/sina22331/paper-kite-workshop-escape.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
-[![make.fun reward](https://make.fun/badge/best-escape-room-game-20261221-1600/reward/sina22331/paper-kite-workshop-escape.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
+[![make.fun rank](https://make.fun/badge/best-escape-room-game-20261221-1600/sina22331/paper-kite-workshop-escape/rank.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
+[![make.fun reward](https://make.fun/badge/best-escape-room-game-20261221-1600/sina22331/paper-kite-workshop-escape/reward.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
 
 You are locked in Auntie Lin's kite workshop on the morning of the Sunrise
 Kite Fair. The parade is forming outside the arched window, Miso the cat is
